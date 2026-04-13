@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #2de0cc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+/* Tarjeta: 450x550px aprox */
+.card {
+  width: 450px;
+  min-height: 550px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* Portada: 450x200px aprox */
+.card-cover {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.card-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Avatar: 120x120px aprox, centrado sobre la portada */
+.card-avatar {
+  display: flex;
+  justify-content: center;
+  margin-top: -60px;
+  position: relative;
+  z-index: 1;
+}
+
+.card-avatar img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid #ffffff;
+  object-fit: cover;
+  object-position: top center;
+  background-color: transparent;
+}
+
+/* Datos del usuario */
+.card-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 16px 32px 20px;
+  flex: 1;
+}
+
+.card-info h1 {
+  font-size: 1.3rem;
+  color: #1a1a1a;
+  margin-bottom: 6px;
+}
+
+.location {
+  font-size: 0.82rem;
+  color: #888;
+  margin-bottom: 12px;
+}
+
+.bio {
+  font-size: 0.8rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+/* Enlace Seguir en GitHub */
+.btn-github {
+  display: inline-block;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 9px 22px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+}
+
+.btn-github:hover {
+  background-color: #333;
+}
+
+/* Footer con redes sociales */
+.card-footer {
+  border-top: 1px solid #eeeeee;
+  padding: 14px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.card-footer a {
+  text-decoration: none;
+  color: #555;
+  font-size: 0.82rem;
+}
+
+.card-footer a:hover {
+  color: #1a1a1a;
+}
